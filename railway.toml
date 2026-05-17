@@ -1,0 +1,16 @@
+[railway]
+  entrypoint = "python coach_server.py"
+  language = "python"
+  pythonVersion = "3.11"
+
+[railway.environment]
+  PORT = "8080"
+  FEISHU_APP_ID = "cli_aa8943c2e9381cde"
+  FEISHU_APP_SECRET = "$FEISHU_APP_SECRET"
+  FEISHU_BASE_TOKEN = "UTJobXJT1a85lDspZfecgPDXnCc"
+  FEISHU_TABLE_ID = "tblPyAhmraamWM1u"
+  FEISHU_BOOKING_TABLE_ID = "tblPyAhmraamWM1u"
+  FEISHU_TEST_TABLE_ID = "tblyY6kyPk3b62iL"
+  SILICON_FLOW_API_KEY = "$SILICON_FLOW_API_KEY"
+  SILICON_FLOW_BASE_URL = "https://api.siliconflow.cn/v1"
+  SILICON_FLOW_MODEL = "Qwen/Qwen3-VL-8B-Instruct"
